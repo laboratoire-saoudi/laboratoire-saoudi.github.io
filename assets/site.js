@@ -8,7 +8,7 @@
   menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded',false)})});
 
   // Open / closed in Morocco time (0 = Sunday)
-  var H={0:[540,900],1:[450,1170],2:[450,1170],3:[450,1170],4:[450,1170],5:[450,1170],6:[450,1170]};
+  var H={0:[510,900],1:[450,1170],2:[450,1170],3:[450,1170],4:[450,1170],5:[450,1170],6:[450,1170]};
   function f(m){return Math.floor(m/60)+'h'+String(m%60).padStart(2,'0')}
   var d,m;
   try{var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Casablanca',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
